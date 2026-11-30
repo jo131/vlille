@@ -1,7 +1,0 @@
-data/
-*.duckdb
-*.duckdb.wal
-__pycache__/
-.venv/
-.ipynb_checkpoints/
-.env
