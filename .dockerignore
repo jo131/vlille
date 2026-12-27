@@ -1,0 +1,6 @@
+data.json
+data/
+*.pt
+*.ipynb
+.git
+.cache.sqlite
